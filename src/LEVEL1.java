@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Main {
+public class LEVEL1 {
 
     // Method to calculate Simple Interest
     public static double calculateSI(double principal, double rate, double time) {
